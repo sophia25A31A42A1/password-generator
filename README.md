@@ -88,4 +88,4 @@ password-generator-cpp/
 ---
 
 ## 🙌 Author
-HELEN SOPHIA
+ TATIPAKA HELEN SOPHIA
